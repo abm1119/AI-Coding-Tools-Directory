@@ -266,6 +266,11 @@ Creator: [Abdul Basit Memon](https://www.engrabm.com)
 - **Tags:** CLI Agent, Python, Open Source, Development Tool
 - **Pricing:** Open Source 
 
+### 21. Terax App
+- **URL:** https://terax.app/
+- **Description:** A terminal-first, open-source desktop dev workspace combining a terminal, editor, and AI workflow in a single lightweight binary.
+- **Tags:** Terminal-Based, All-in-One, Open Source, Local-First
+- **Pricing:** Free (Open Source)
 ---
 
 ## 🎨 AI POWERED AGENTIC APP BUILDERS 
@@ -884,7 +889,7 @@ Creator: [Abdul Basit Memon](https://www.engrabm.com)
 
 ---
 
-## 📊 CODE REVIEW
+## 📊 CODE REVIEW and BUG FINDING Tools
 
 ### 1. Coderabbit
 - **URL:** https://coderabbit.ai
@@ -903,6 +908,42 @@ Creator: [Abdul Basit Memon](https://www.engrabm.com)
 - **Description:** Python code analysis and review agent
 - **Tags:** Code Review, Python-Focused, Static Analysis, Quality
 - **Pricing:** Freemium
+
+### 4. SonarQube
+- **URL:** https://www.sonarsource.com/products/sonarqube/downloads/
+- **Description:** A market-leading platform for continuous code quality and security analysis that detects bugs, vulnerabilities, and code smells across numerous programming languages.
+- **Tags:** Code Quality, Static Analysis (SAST), Security, Enterprise
+- **Pricing:** Freemium (Community/Developer/Enterprise editions)
+
+### 5. Snyk Code
+- **URL:** https://snyk.io/code-checker/
+- **Description:** An AI-powered developer-first security tool that identifies and helps remediate vulnerabilities in source code in real-time during the development process.
+- **Tags:** Security, SAST, Developer-Centric, AI-Powered
+- **Pricing:** Freemium
+
+### 6. ScanCode Toolkit
+- **URL:** https://github.com/aboutcode-org/scancode-toolkit
+- **Description:** An open-source tool for software composition analysis (SCA) that detects licenses, copyrights, and dependencies to identify open-source usage and vulnerabilities.
+- **Tags:** Open Source, SCA, Compliance, Security
+- **Pricing:** Open Source
+
+### 7. CodeScan
+- **URL:** https://github.com/codescan-ai/codescan
+- **Description:** A comprehensive static analysis and security tool specifically optimized for Salesforce environments (Apex, Visualforce, Lightning, etc.) to ensure high code standards.
+- **Tags:** Salesforce-Focused, Static Analysis, Security, Compliance
+- **Pricing:** Free + Paid
+
+### 8. Kirin
+- **URL:** https://www.getkirin.com/
+- **Description:** An AI-integrated platform that helps organizations automate security workflows and compliance checks by providing actionable insights directly into the development pipeline.
+- **Tags:** AI-Integrated, Security Automation, Workflow Management, Compliance
+- **Pricing:** Contact for Pricing
+
+### 9.GuardScan
+- **URL:** https://github.com/ntanwir10/GuardScan
+- **Description:** An open-source security scanning utility built to identify potential security risks and misconfigurations within software projects.
+- **Tags:** Open Source, Security, Vulnerability Scanning, Utility
+- **Pricing:** Open Source
 
 ---
 
