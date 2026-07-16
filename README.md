@@ -142,6 +142,13 @@ Creator: [Abdul Basit Memon](https://www.engrabm.com)
 - **Description:** An agentic AI development partner designed for enterprises to modernize legacy codebases (like COBOL/RPG), manage compliance, and scale software delivery.
 - **Tags:** Enterprise, Legacy Modernization, Agentic, IDE-Integrated
 - **Pricing:** Freemium/Contact for Enterprise
+
+### 22. AgnesCode
+- **URL:** https://agnes-ai.com/agnescode
+- **Description:** Part of the Agnes AI ecosystem, this tool focuses on providing high-frequency, AI-native collaborative workflows designed to integrate seamlessly into everyday software development tasks.
+- **Tags:** AI-Native, Collaborative, Workflow Integration, Productivity
+- **Pricing:** Contact for Enterprise/Subscription
+
 ---
 
 ## 💻 CLI BASED AGENTIC TOOLS AND AI POWERED CODERS
@@ -271,6 +278,25 @@ Creator: [Abdul Basit Memon](https://www.engrabm.com)
 - **Description:** A terminal-first, open-source desktop dev workspace combining a terminal, editor, and AI workflow in a single lightweight binary.
 - **Tags:** Terminal-Based, All-in-One, Open Source, Local-First
 - **Pricing:** Free (Open Source)
+
+### 22. Grok Build
+- **URL:** https://grok.com/build   
+- **Description:** An autonomous AI coding agent by xAI that operates directly in the terminal to handle feature development, project architecture, and multi-file refactoring at an enterprise scale.
+- **Tags:** CLI Agent, Autonomous Engineering, Enterprise, Terminal-Based
+- **Pricing:** Available for SuperGrok and X Premium Plus subscribers
+
+### 23. Crush
+- **URL:** https://github.com/charmbracelet/crush | https://charm.land/ 
+- **Description:** A "glamorous" terminal-first AI coding agent from Charmbracelet, featuring multi-model support, session-based workflows, and deep integration with LSP/MCP protocols.
+- **Tags:** CLI Agent, Terminal-First, Open Source, Multi-Model
+- **Pricing:** Open Source
+
+### 24. Grok Build
+- **URL:** https://grok.com/build   
+- **Description:** An autonomous AI coding agent by xAI that operates directly in the terminal to handle feature development, project architecture, and multi-file refactoring at an enterprise scale.
+- **Tags:** CLI Agent, Autonomous Engineering, Enterprise, Terminal-Based
+- **Pricing:** Available for SuperGrok and X Premium Plus subscribers.
+
 ---
 
 ## 🎨 AI POWERED AGENTIC APP BUILDERS 
