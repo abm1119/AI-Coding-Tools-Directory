@@ -333,6 +333,12 @@ Creator: [Abdul Basit Memon](https://www.engrabm.com)
 - **Tags:** CLI, Terminal, Rust, Open Source, Fleet Execution
 - **Pricing:** Free (Open source software; brings your own API keys or local model endpoints)  
 
+### 31.Kimi Code CLI
+- **URL:** https://github.com/MoonshotAI/kimi-code
+- **Description:** Moonshot AI's official terminal coding agent harness featuring single-binary distribution, video input capabilities, built-in subagent orchestration, and native Agent Client Protocol (ACP) support for IDE integration
+- **Tags:** CLI, Terminal, Open Source, Moonshot AI, ACP
+- **Pricing:** Freemium
+
 ---
 
 ## 🎨 AI POWERED AGENTIC APP BUILDERS 
