@@ -291,11 +291,47 @@ Creator: [Abdul Basit Memon](https://www.engrabm.com)
 - **Tags:** CLI Agent, Terminal-First, Open Source, Multi-Model
 - **Pricing:** Open Source
 
-### 24. Grok Build
-- **URL:** https://grok.com/build   
-- **Description:** An autonomous AI coding agent by xAI that operates directly in the terminal to handle feature development, project architecture, and multi-file refactoring at an enterprise scale.
-- **Tags:** CLI Agent, Autonomous Engineering, Enterprise, Terminal-Based
-- **Pricing:** Available for SuperGrok and X Premium Plus subscribers.
+### 24. Amp Code
+- **URL:** https://ampcode.com/
+- **Description:** A frontier agentic coding assistant that runs locally or in cloud-based remote machines ("orbs") to plan, execute, and run parallel AI tasks across the web, terminal, and IDE.
+- **Tags:** CLI Agent, Cloud Orbs, Autonomous Engineering, Multi-Model
+- **Pricing:** Freemium (Monthly subscriptions & Pay-as-you-go)
+
+### 25. Codex CLI
+- **URL:** https://github.com/openai/codex   
+- **Description:** OpenAI's official open-source terminal coding agent built in Rust that provides local repository access, sandboxing, approvals, MCP, and multi-file code editing from the command line.
+- **Tags:** CLI Agent, Terminal-Based, Rust, Autonomous, OpenAI
+- **Pricing:** Freemium
+
+### 26. Pi Coding Agent (Coding Harness)
+- **URL:** https://pi.dev/
+- **Description:** A minimal, highly customizable terminal assistant by Mario Zechner offering tree-structured history, multi-provider support, and fine-grained control over context, models, prompts, and tools.
+- **Tags:** CLI, Terminal, Open Source, Extensible, Multi-Provider
+- **Pricing:** Free (Open source software; requires user-provided API keys or local model endpoints)
+
+### 27. Jcode (Another Harness)
+- **URL:** https://github.com/1jehuang/jcode
+- **Description:** A high-performance, next-generation agent harness built to push the skill ceiling of coding agents, featuring a semantic memory system, negative-space info widgets, and optimized rendering speeds.
+- **Tags:** CLI, Terminal, High Performance, Semantic Memory, Open Source
+- **Pricing:** Free (Open source software; requires underlying LLM API provider usage)
+
+### 28.  OpenClaude (Harness Provide)
+- **URL:** https://github.com/Gitlawb/openclaude
+- **Description:** An open-source coding-agent CLI that brings flexible multi-provider support (cloud APIs and local backends like Ollama) into a unified terminal workflow with built-in file tools, MCP, and agents
+- **Tags:** CLI, Terminal, Open Source, Multi-Provider, MCP
+- **Pricing:** Free (Open source software; requires user-provided API keys or local model endpoints)
+
+### 29. Little Coder
+- **URL:** https://github.com/itayinbarr/little-coder
+- **Description:** A specialized coding agent harness built on top of Pi that pairs robust scaffolding, bundled extensions, and dynamic KV-cache management to optimize small, local open-source models for heavy coding tasks.
+- **Tags:** CLI, Terminal, Local LLM, Ollama, Open Source
+- **Pricing:**Free (Open source software; runs on local consumer hardware with zero token costs)
+
+### 30. Codewhale
+- **URL:** https://github.com/Hmbown/CodeWhale
+- **Description:** A community-driven, Rust-based terminal coding agent harness that supports multi-provider switching, fleet execution, append-only ledgers, and repository constitutions for write-guard constraints.  
+- **Tags:** CLI, Terminal, Rust, Open Source, Fleet Execution
+- **Pricing:** Free (Open source software; brings your own API keys or local model endpoints)  
 
 ---
 
@@ -361,33 +397,38 @@ Creator: [Abdul Basit Memon](https://www.engrabm.com)
 - **Tags:** App Builder, Automation-Focused, AI-Powered, Deployment-Ready
 - **Pricing:** Freemium
 
+### 11. Newly
+- **URL:** https://newly.app/
+- **Description:** AI-powered platform for building, deploying, and managing native iOS/Android apps via React Native.
+- **Tags:** Mobile Development, No-Code, Native Apps
+- **Pricing:** Freemium
+
 ---
 
 ## 🛠️ AI POWERED AGENTIC IN-IDE EXTENSIONS
 
-### 1. GitHub Copilot
+### 1. Codex
+- **Description:** OpenAI's official IDE extension bringing context-aware code generation, multi-file editing, and inline assistance directly into code editors.
+- **Tags:** IDE Extension, Editor Integration, Autonomous, OpenAI
+- **Pricing:** Freemium (Tiered via ChatGPT plans or API key billing)
+
+### 2. GitHub Copilot
 - **URL:** https://github.com/features/copilot
 - **Description:** Industry-leading code completion and chat inside GitHub, VS Code, and other IDEs with multi-model support
 - **Tags:** IDE Extension, Code Completion, Chat Interface, Multi-IDE Support, GitHub Integration
 - **Pricing:** Free for students + Paid subscription
 
-### 2. Cline
+### 3. Cline (Multi-purpose)
 - **URL:** https://cline.bot
-- **Description:** Autonomous coding agent in IDE - can edit files, execute commands, use browser; works in VS Code, JetBrains, and Windsurf
-- **Tags:** IDE Extension, Autonomous Agent, Multi-IDE, Browser Automation, Permission-Based
-- **Pricing:** Free (cloud agents have tiers)
+- **Description:** Open-source, agentic AI coding assistant for VS Code and IDEs that plans, edits files, runs terminal commands, and integrates via MCP with bring-your-own-keys flexibility.
+- **Tags:** CLI Agent, IDE Extension, Open Source, Autonomous, Multi-Model
+- **Pricing:** Open Source (Bring-Your-Own-Key / Pay-As-You-Go)
 
-### 3. AmpCode
-- **URL:** https://ampcode.com
-- **Description:** Best agentic extension - frontier coding agent using state-of-the-art models with multi-model orchestration and thread persistence
-- **Tags:** IDE Extension, Agentic, Multi-Model, Threads/History, Production-Grade
-- **Pricing:** Free tier ($10 daily) + pay-as-you-go
-
-### 4. kilo code
-- **URL:** https://plugins.jetbrains.com/plugin/28350-kilo-code
-- **Description:** AI coding assistant for JetBrains IDEs with 400+ model access and transparent pricing
-- **Tags:** IDE Extension, JetBrains-Specific, Multi-Model Access, Smart Indexing
-- **Pricing:** Freemium
+### 4. kilo code (Multi-purpose)
+- **URL:** https://kilo.ai/
+- **Description:** Open-source agentic engineering platform and coding assistant supporting 500+ models across VS Code, JetBrains, and CLI with zero inference markup.
+- **Tags:** CLI Agent, IDE Extension, Open Source, Multi-Model
+- **Pricing:** Freemium (Pay-as-you-go provider rates with zero markup / Bring Your Own Keys)
 
 ### 5. RooCode
 - **URL:** https://roocode.com
@@ -420,7 +461,7 @@ Creator: [Abdul Basit Memon](https://www.engrabm.com)
 - **Pricing:** Freemium
 
 ### 10. Firebender
-- **URL:** https://firebender.ai
+- **URL:** https://firebender.com | https://firebender.ai
 - **Description:** Specialized Android Studio and Mobile Apps agent for native Android development
 - **Tags:** IDE Extension, Android-Specific, Native Development, Mobile Focus
 - **Pricing:** Paid
@@ -489,9 +530,9 @@ Creator: [Abdul Basit Memon](https://www.engrabm.com)
 - **Tags:** Web Builder, Full-Stack, AI-Powered, Rapid Development
 - **Pricing:** Freemium
 
-### 3. openhands
+### 3. openhands (Multi-purpose)
 - **URL:** https://openhands.ai
-- **Description:** Open-source AI agent that also works in VS Code for autonomous software engineering
+- **Description:** Open-source AI agent that also works in VS Code for autonomous software engineering, also on Cli as well.
 - **Tags:** Web Builder, Open Source, Multi-Environment, Software Engineering
 - **Pricing:** Free (open source)
 
@@ -627,133 +668,127 @@ Creator: [Abdul Basit Memon](https://www.engrabm.com)
 - **Tags:** Web Builder, AI-Powered, Build Automation, Development Platform
 - **Pricing:** Freemium
 
-### 26. Firebender
-- **URL:** https://firebender.dev
-- **Description:** Specialized builder for Android and Mobile Apps with AI agent support
-- **Tags:** Web Builder, Mobile-Focused, AI Agent, Native Development
-- **Pricing:** Paid
-
-### 27. app.amplication.com
+### 26. app.amplication.com
 - **URL:** https://app.amplication.com
 - **Description:** Open-source backend code generator for Node.js applications
 - **Tags:** Web Builder, Backend Generator, Node.js, Open Source
 - **Pricing:** Freemium (open source)
 
-### 28. Fine.dev
+### 27. Fine.dev
 - **URL:** https://fine.dev
 - **Description:** Build agents and AI workflows for custom development tasks
 - **Tags:** Web Builder, Agent Builder, Workflow Creation, AI-Native
 - **Pricing:** Freemium
 
-### 29. Vellum
+### 28. Vellum
 - **URL:** https://www.vellum.ai
 - **Description:** Make agents and workflows by text - AI agent creation platform
 - **Tags:** Web Builder, Agent Creation, Workflow Building, Text-Driven
 - **Pricing:** Freemium with paid tiers
 
-### 30. Softgen.ai
+### 29. Softgen.ai
 - **URL:** https://softgen.ai
 - **description:** Software generation platform with AI for rapid development
 - **Tags:** Web Builder, Code Generation, Software Factory, AI-Powered
 - **Pricing:** Freemium
 
-### 31. chilledsites.com
+### 30. chilledsites.com
 - **URL:** http://chilledsites.com
 - **Description:** Design inspiration and web builder resources
 - **Tags:** Web Builder, Design Resources, Inspiration
 - **Pricing:** Free
 
-### 32. Websim
+### 31. Websim
 - **URL:** https://websim.ai
 - **Description:** Web simulation and building environment with AI assistance
 - **Tags:** Web Builder, Simulation, AI-Powered, Web Development
 - **Pricing:** Freemium
 
-### 33. Ohara.ai
+### 32. Ohara.ai
 - **URL:** https://ohara.ai
 - **Description:** Make mini apps with vibe - AI builder for quick, creative app creation
 - **Tags:** Web Builder, Mini Apps, Creative Building, AI-Powered
 - **Pricing:** Freemium
 
-### 34. PYUI Builder
+### 33. PYUI Builder
 - **URL:** https://pyui.io
 - **Description:** Amazing drag-and-drop Python UI builder with AI assistance
 - **Tags:** Web Builder, Python-Focused, Drag-and-Drop, UI-First
 - **Pricing:** Freemium
 
-### 35. e2b.dev
+### 34. e2b.dev
 - **URL:** https://e2b.dev
 - **Description:** Agentic development environment with sandboxed code execution
 - **Tags:** Web Builder, Sandbox Environment, Code Execution, Agentic
 - **Pricing:** Freemium with paid tiers
 
-### 36. flatlogic.com
+### 35. flatlogic.com
 - **URL:** https://flatlogic.com
 - **Description:** AI-powered software development platform for rapid application creation
 - **Tags:** Web Builder, AI-Powered, Rapid Development, Full-Stack
 - **Pricing:** Freemium
 
-### 37. Databutton
+### 36. Databutton
 - **URL:** https://databutton.com
 - **Description:** Make apps and web apps without code with integrated databases and APIs
 - **Tags:** Web Builder, No-Code, Database Integration, Full-Stack
 - **Pricing:** Freemium
 
-### 38. ToolJet
+### 37. ToolJet
 - **URL:** https://www.tooljet.com
 - **Description:** Build full-stack enterprise internal apps with open-source platform
 - **Tags:** Web Builder, Internal Tools, Open Source, Enterprise
 - **Pricing:** Freemium (open source) + cloud
 
-### 39. Create.xyz
+### 38. Create.xyz
 - **URL:** https://create.xyz
 - **Description:** Make web pages with AI assistance
 - **Tags:** Web Builder, Web Pages, AI-Powered, Content-Focused
 - **Pricing:** Freemium
 
-### 40. leap.new
+### 39. leap.new
 - **URL:** https://leap.new
 - **Description:** Build apps and web apps rapidly with AI
 - **Tags:** Web Builder, Rapid Development, Mobile & Web, AI-Powered
 - **Pricing:** Freemium
 
-### 41. floot.com
+### 40. floot.com
 - **URL:** https://floot.com
 - **Description:** Make amazing apps and websites with AI assistance
 - **Tags:** Web Builder, Universal Builder, AI-Powered, Full-Stack
 - **Pricing:** Freemium
 
-### 42. appwizzy.com
+### 41. appwizzy.com
 - **URL:** https://appwizzy.com
 - **Description:** Build scalable apps and websites with AI
 - **Tags:** Web Builder, Scalability-Focused, Enterprise, AI-Powered
 - **Pricing:** Freemium with paid plans
 
-### 43. gitpod.io/ai
+### 42. gitpod.io/ai
 - **URL:** https://app.gitpod.io/ai
 - **Description:** AI-powered cloud development environment integrated with Git and GitHub
 - **Tags:** Web Builder, Cloud IDE, Git Integration, GitHub-Native
 - **Pricing:** Free tier + paid
 
-### 44. robocoders.ai
+### 43. robocoders.ai
 - **URL:** https://www.robocoder.ai
 - **Description:** Automated code reviews and generation by Blackbox (now Robocoders)
 - **Tags:** Web Builder, Code Review Automation, Code Generation
 - **Pricing:** Freemium
 
-### 45. giselles.ai
+### 44. giselles.ai
 - **URL:** https://giselles.ai
 - **Description:** Make agents by drag and drop - visual agent builder interface
 - **Tags:** Web Builder, Agent Creation, Drag-and-Drop, Visual Programming
 - **Pricing:** Freemium
 
-### 46. Onsapace.ai
+### 45. Onsapace.ai
 - **URL:** https://www.onspace.ai/
 - **Description:** AI-powered no-code platform for building full-stack web and mobile apps from natural language prompts.(similar to lovable)
 - **Tags:** AI App Builder, No-Code, Full-Stack, Web Apps, Mobile Apps, Developer Tools
 - **Pricing:** Freemium (Free plan available, Pro from $25/month)
 
-### 47. Fimo.ai
+### 46. Fimo.ai
 - **URL:** https://fimo.ai/new
 - **Description:** A prompt-based AI coding assistant that offers an interactive, step-by-step guidance mode to help users build software through conversational interfaces.
 - **Tags:** AI Assistant, Conversational, Web-Based
@@ -929,46 +964,64 @@ Creator: [Abdul Basit Memon](https://www.engrabm.com)
 - **Tags:** Code Review, Automation, Code Quality, Analysis
 - **Pricing:** Freemium
 
-### 3. pyrefly
-- **URL:** https://pyrefly.io
-- **Description:** Python code analysis and review agent
-- **Tags:** Code Review, Python-Focused, Static Analysis, Quality
-- **Pricing:** Freemium
+### 3. Greptile
+- **URL:** https://www.greptile.com
+- **Description:** AI-powered code review agent that deeply understands codebases to catch bugs and issues missed by human reviewers. YC-backed startup with deep codebase analysis.
+- **Tags:** Code Review, AI-Powered, Deep Code Analysis, Bug Detection, Y Combinator
+- **Pricing:** Freemium + Enterprise plans
 
-### 4. SonarQube
+### 4. pyrefly
+- **URL:** https://pyrefly.org
+- **Description:** Meta's open-source, high-performance Python type checker written in Rust. Capable of checking 1.8M lines/sec with incremental computation engine for responsive IDE integration.
+- **Tags:** Code Review, Python-Focused, Type Checking, Static Analysis, Open Source, Meta
+- **Pricing:** Open Source (free)
+
+### 5. SonarQube
 - **URL:** https://www.sonarsource.com/products/sonarqube/downloads/
 - **Description:** A market-leading platform for continuous code quality and security analysis that detects bugs, vulnerabilities, and code smells across numerous programming languages.
 - **Tags:** Code Quality, Static Analysis (SAST), Security, Enterprise
 - **Pricing:** Freemium (Community/Developer/Enterprise editions)
 
-### 5. Snyk Code
+### 6. Snyk Code
 - **URL:** https://snyk.io/code-checker/
 - **Description:** An AI-powered developer-first security tool that identifies and helps remediate vulnerabilities in source code in real-time during the development process.
 - **Tags:** Security, SAST, Developer-Centric, AI-Powered
 - **Pricing:** Freemium
 
-### 6. ScanCode Toolkit
+### 7. ScanCode Toolkit
 - **URL:** https://github.com/aboutcode-org/scancode-toolkit
 - **Description:** An open-source tool for software composition analysis (SCA) that detects licenses, copyrights, and dependencies to identify open-source usage and vulnerabilities.
 - **Tags:** Open Source, SCA, Compliance, Security
 - **Pricing:** Open Source
 
-### 7. CodeScan
+### 8. CodeScan
 - **URL:** https://github.com/codescan-ai/codescan
 - **Description:** A comprehensive static analysis and security tool specifically optimized for Salesforce environments (Apex, Visualforce, Lightning, etc.) to ensure high code standards.
 - **Tags:** Salesforce-Focused, Static Analysis, Security, Compliance
 - **Pricing:** Free + Paid
 
-### 8. Kirin
+### 9. Kirin
 - **URL:** https://www.getkirin.com/
 - **Description:** An AI-integrated platform that helps organizations automate security workflows and compliance checks by providing actionable insights directly into the development pipeline.
 - **Tags:** AI-Integrated, Security Automation, Workflow Management, Compliance
 - **Pricing:** Contact for Pricing
 
-### 9.GuardScan
+### 10. Macroscope
+- **URL:** https://macroscope.com
+- **Description:** Enterprise application security testing (AST) automation and vulnerability management platform that integrates SAST, DAST, and SCA tools for comprehensive code security analysis, deduplication, and risk prioritization.
+- **Tags:** Security Testing, SAST, DAST, SCA, Vulnerability Management, Enterprise
+- **Pricing:** Contact for Enterprise Pricing
+
+### 11. GuardScan
 - **URL:** https://github.com/ntanwir10/GuardScan
 - **Description:** An open-source security scanning utility built to identify potential security risks and misconfigurations within software projects.
 - **Tags:** Open Source, Security, Vulnerability Scanning, Utility
+- **Pricing:** Open Source
+
+### 12. Matter-ai
+- **URL:** https://github.com/MatterAIOrg/matter-ai
+- **Description:** AI-powered code review and bug detection tool for automated code quality analysis and vulnerability identification in software projects.
+- **Tags:** Open Source, Code Review, Bug Detection, AI-Powered, Security
 - **Pricing:** Open Source
 
 ---
