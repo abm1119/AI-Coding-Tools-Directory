@@ -1198,6 +1198,12 @@ Creator: [Abdul Basit Memon](https://www.engrabm.com)
 - **Tags:** MCP, Registry, Discovery, Community
 - **Pricing:** Free (directory)
 
+### 6. Agent QA
+- **URL:** https://github.com/vostride/agent-qa
+- **Description:** Source-available QA harness for natural-language web and mobile regression tests with a local MCP server
+- **Tags:** MCP, Test Automation, QA, Web Testing, Mobile Testing
+- **Pricing:** No software fee for permitted use; model, browser, or device-provider costs may apply
+
 ---
 
 ## 🎯 PLANNING AND BEFORE BUILDING
