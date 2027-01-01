@@ -1198,6 +1198,12 @@ Creator: [Abdul Basit Memon](https://www.engrabm.com)
 - **Tags:** MCP, Registry, Discovery, Community
 - **Pricing:** Free (directory)
 
+### 6. Altworthy MCP
+- **URL:** https://altworthy.com/agents
+- **Description:** Find alternatives to Big Tech apps and compare ownership, pricing and licenses using dated sources
+- **Tags:** MCP, Software Discovery, Research, Product Comparison
+- **Pricing:** Free (up to 1,000 product records per person or IP address per day)
+
 ---
 
 ## 🎯 PLANNING AND BEFORE BUILDING
