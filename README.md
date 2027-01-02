@@ -1240,6 +1240,14 @@ Creator: [Abdul Basit Memon](https://www.engrabm.com)
 
 ---
 
+### 7. Seb AI
+- **URL:** https://sebaioffical.lovable.app
+- **Description:** Free AI chat assistant by Seb AI Inc, no sign-up needed, with free S1 Mini, S1, S1 Pro, S2, Coder and S3 models, plus Seb AI Studio and an API
+- **Tags:** Planning Tool, AI Chat Assistant, Coding Assistant, Web-Based
+- **Pricing:** Free models + premium S4/S4.1
+
+---
+
 ## 📝 HOW TO CONTRIBUTE
 
 Found a new AI tool or have updates? We welcome contributions!
